@@ -7,8 +7,8 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.4
 Requires at least: 3.8
-Tested up to: 7.1
-Stable tag: 1.3.11
+Tested up to: 7.2
+Stable tag: 1.3.12
 
 Import products from the Datafeedr API into your WooCommerce store.
 
@@ -209,6 +209,9 @@ Our support area can be found here: [https://datafeedrapi.helpscoutdocs.com/](ht
 2. General settings
 
 == Changelog ==
+
+= 1.3.12 - 2026/12/07 =
+* Updated "tested up to" value
 
 = 1.3.11 - 2026/10/05 =
 * Security: Escaped the Home Depot impression tracking URL before output.

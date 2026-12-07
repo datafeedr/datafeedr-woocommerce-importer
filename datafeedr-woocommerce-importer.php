@@ -9,8 +9,8 @@ Text Domain: dfrpswc_integration
 License: GPL v3
 Requires PHP: 7.4
 Requires at least: 3.8
-Tested up to: 7.1
-Version: 1.3.11
+Tested up to: 7.2
+Version: 1.3.12
 
 WC requires at least: 3.0
 WC tested up to: 9.0
@@ -42,7 +42,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Define constants.
  */
-define( 'DFRPSWC_VERSION', '1.3.11' );
+define( 'DFRPSWC_VERSION', '1.3.12' );
 define( 'DFRPSWC_DB_VERSION', '1.2.0' );
 define( 'DFRPSWC_URL', plugin_dir_url( __FILE__ ) );
 define( 'DFRPSWC_PATH', plugin_dir_path( __FILE__ ) );
